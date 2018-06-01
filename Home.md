@@ -1,8 +1,40 @@
-GIGSEA: Genotype Imputed Gene Set Enrichment Analysis
-author: |
-  | Shijia Zhu
-  | Department of Genetics and Genomic Sciences and Icahn Institute for Genomics and Multiscale Biology, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA
-date: "August 28, 2017"
+# GIGSEA: Genotype Imputed Gene Set Enrichment Analysis using GWAS Summary Level Data
+We presented the Genotype Imputed Gene Set Enrichment Analysis (GIGSEA), a 
+novel method that uses GWAS-and-eQTL-imputed differential gene expression to 
+interrogate gene set enrichment for the trait-associated SNPs. By incorporating 
+eQTL from large gene expression studies, e.g. GTEx, GIGSEA appropriately 
+addresses such challenges for SNP enrichment as gene size, gene boundary, 
+andmultiple-marker regulation. The weighted linear regression model, taking as 
+weights both imputation accuracy and model completeness, was used to test the 
+enrichment, properly adjusting the bias due to redundancy in different gene 
+sets. The permutation test, furthermore, is used to evaluate the significance 
+of enrichment, whose efficiency can be largely elevated by expressing the 
+computational intensive part in terms of large matrix operation. We have shown 
+the appropriate type I error rates for GIGSEA (<5%), and the preliminary 
+results also demonstrate its good performance to uncover the real biological 
+signal. 
+
+## Contents
+* [Abstract](https://github.com/zhushijia/GIGSEA/wiki#abstract)
+* [1. Import packages](https://github.com/zhushijia/GIGSEA/wiki#1-import-packages)
+* [2. Quick start ](https://github.com/zhushijia/GIGSEA/wiki#2-quick-start)
+* [3. One example of MetaXcan output](https://github.com/zhushijia/GIGSEA/wiki#3-one-example-of-metaxcan-output)
+* [4. Load data of gene sets](https://github.com/zhushijia/GIGSEA/wiki#4-load-data-of-gene-sets)
+* *  [4.1 Discrete-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#41-discrete-valued-gene-sets)
+* * [4.2 Continuous-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#42-continuous-valued-gene-sets)
+* * [4.3 User self-defined gene set](https://github.com/zhushijia/GIGSEA/wiki#43-user-self-defined-gene-set)
+* [5. Gene set enrichment analysis](https://github.com/zhushijia/GIGSEA/wiki#5-gene-set-enrichment-analysis)
+* * [5.1 Gene set enrichment analysis using weighted simple linear regression] 
+
+
+
+
+
+
+
+
+
+
 
 ## Abstract
 We presented the Genotype Imputed Gene Set Enrichment Analysis (GIGSEA), a 
@@ -388,6 +420,5 @@ weightedGSEA(data, geneCol='gene', fcCol='fc', weightCol= 'weights',
     geneSet=c("MSigDB.KEGG.Pathway","Fantom5.TF","TargetScan.miRNA","GO"), 
     permutationNum=10000, outputDir="./GIGSEA" )
 
-#dir("./GIGSEA")
+dir("./GIGSEA")
 ```
-
