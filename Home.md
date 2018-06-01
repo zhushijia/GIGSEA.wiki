@@ -313,7 +313,7 @@ format( object.size(net2), units = "auto")
 
 
 ## 5. Gene set enrichment analysis
-### 5.1 Gene set enrichment analysis using weighted simple linear regression
+### 5.1 GSEA using weighted simple linear regression model
 After obtaining the imputed differential gene expression and the weights, we 
 build the weighted linear regression model to investigate the gene set 
 enrichment. Permutation test was used to adjust the p values of the regression 
@@ -346,7 +346,7 @@ system.time( SGSEA.res2 <- permutationSimpleLmMatrix( fc=data2$fc ,
 head(SGSEA.res2)
 ```
 
-### 5.2 Gene set enrichment analysis using weighted multiple regression model
+### 5.2 GSEA using weighted multiple linear regression model
 A gene may function in multiple ways and thus appear multiple times in 
 functional gene sets. In spite of reflecting the crosstalk between gene sets, 
 such overlap may make the results of gene set analysis more difficult to 
