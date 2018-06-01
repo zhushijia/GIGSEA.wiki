@@ -14,18 +14,6 @@ the appropriate type I error rates for GIGSEA (<5%), and the preliminary
 results also demonstrate its good performance to uncover the real biological 
 signal. 
 
-## Contents
-* [Abstract](https://github.com/zhushijia/GIGSEA/wiki#abstract)
-* [1. Import packages](https://github.com/zhushijia/GIGSEA/wiki#1-import-packages)
-* [2. Quick start ](https://github.com/zhushijia/GIGSEA/wiki#2-quick-start)
-* [3. One example of MetaXcan output](https://github.com/zhushijia/GIGSEA/wiki#3-one-example-of-metaxcan-output)
-* [4. Load data of gene sets](https://github.com/zhushijia/GIGSEA/wiki#4-load-data-of-gene-sets)
-* *  [4.1 Discrete-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#41-discrete-valued-gene-sets)
-* * [4.2 Continuous-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#42-continuous-valued-gene-sets)
-* * [4.3 User self-defined gene set](https://github.com/zhushijia/GIGSEA/wiki#43-user-self-defined-gene-set)
-* [5. Gene set enrichment analysis](https://github.com/zhushijia/GIGSEA/wiki#5-gene-set-enrichment-analysis)
-* * [5.1 Gene set enrichment analysis using weighted simple linear regression] 
-
 
 
 
@@ -51,6 +39,19 @@ computational intensive part in terms of large matrix operation. We have shown
 the appropriate type I error rates for GIGSEA (<5%), and the preliminary 
 results also demonstrate its good performance to uncover the real biological 
 signal. 
+
+## Contents
+* [Abstract](https://github.com/zhushijia/GIGSEA/wiki#abstract)
+* [1. Import packages](https://github.com/zhushijia/GIGSEA/wiki#1-import-packages)
+* [2. Quick start ](https://github.com/zhushijia/GIGSEA/wiki#2-quick-start)
+* [3. One example of MetaXcan output](https://github.com/zhushijia/GIGSEA/wiki#3-one-example-of-metaxcan-output)
+* [4. Load data of gene sets](https://github.com/zhushijia/GIGSEA/wiki#4-load-data-of-gene-sets)
+* *  [4.1 Discrete-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#41-discrete-valued-gene-sets)
+* * [4.2 Continuous-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#42-continuous-valued-gene-sets)
+* * [4.3 User self-defined gene set](https://github.com/zhushijia/GIGSEA/wiki#43-user-self-defined-gene-set)
+* [5. Gene set enrichment analysis](https://github.com/zhushijia/GIGSEA/wiki#5-gene-set-enrichment-analysis)
+* * [5.1 Gene set enrichment analysis using weighted simple linear regression] 
+
 
 
 ## 1. Import packages
