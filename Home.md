@@ -17,7 +17,6 @@ results also demonstrate its good performance to uncover the real biological
 signal. 
 
 ## Contents
-* [Abstract](https://github.com/zhushijia/GIGSEA/wiki#abstract)
 * [1. Import packages](https://github.com/zhushijia/GIGSEA/wiki#1-import-packages)
 * [2. Quick start ](https://github.com/zhushijia/GIGSEA/wiki#2-quick-start)
 * [3. One example of MetaXcan output](https://github.com/zhushijia/GIGSEA/wiki#3-one-example-of-metaxcan-output)
