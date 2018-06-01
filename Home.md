@@ -1,28 +1,4 @@
 # GIGSEA: Genotype Imputed Gene Set Enrichment Analysis using GWAS Summary Level Data
-We presented the Genotype Imputed Gene Set Enrichment Analysis (GIGSEA), a 
-novel method that uses GWAS-and-eQTL-imputed differential gene expression to 
-interrogate gene set enrichment for the trait-associated SNPs. By incorporating 
-eQTL from large gene expression studies, e.g. GTEx, GIGSEA appropriately 
-addresses such challenges for SNP enrichment as gene size, gene boundary, 
-andmultiple-marker regulation. The weighted linear regression model, taking as 
-weights both imputation accuracy and model completeness, was used to test the 
-enrichment, properly adjusting the bias due to redundancy in different gene 
-sets. The permutation test, furthermore, is used to evaluate the significance 
-of enrichment, whose efficiency can be largely elevated by expressing the 
-computational intensive part in terms of large matrix operation. We have shown 
-the appropriate type I error rates for GIGSEA (<5%), and the preliminary 
-results also demonstrate its good performance to uncover the real biological 
-signal. 
-
-
-
-
-
-
-
-
-
-
 
 ## Abstract
 We presented the Genotype Imputed Gene Set Enrichment Analysis (GIGSEA), a 
@@ -50,7 +26,9 @@ signal.
 * * [4.2 Continuous-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#42-continuous-valued-gene-sets)
 * * [4.3 User self-defined gene set](https://github.com/zhushijia/GIGSEA/wiki#43-user-self-defined-gene-set)
 * [5. Gene set enrichment analysis](https://github.com/zhushijia/GIGSEA/wiki#5-gene-set-enrichment-analysis)
-* * [5.1 Gene set enrichment analysis using weighted simple linear regression] 
+* * [5.1 GSEA using weighted simple linear regression](https://github.com/zhushijia/GIGSEA/wiki#51-gene-set-enrichment-analysis-using-weighted-simple-linear-regression)
+* * [5.2 GSEA using weighted multiple regression model](https://github.com/zhushijia/GIGSEA/wiki#52-gene-set-enrichment-analysis-using-weighted-multiple-regression-model)
+* * [5.3 One-step weighted GSEA](https://github.com/zhushijia/GIGSEA/wiki#53-one-step-weightedgsea)
 
 
 
