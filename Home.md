@@ -41,6 +41,7 @@ package. In addition, GIGSEA uses the local fdr, implemented by the R package
 ```{r}
 library(GIGSEA)
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 ## 2. Quick start
 GIGSEA first uses MetaXcan (also called "s-predixcan") to impute 
@@ -70,6 +71,7 @@ for the trait-associated SNPs.
 ***In case that users had neither installed MetaXcan nor run the online 
 MetaXcan, an example of MetaXcan-imputed differential gene expression is given 
 as follows. Users can use it to test the codes of GIGSEA step by step.
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 ## 3. One example of MetaXcan output
 MetaXcan integrates GWAS summary result with eQTL information to map 
@@ -146,6 +148,7 @@ weights <- usedFrac*r2
 data <- data.frame(gene,fc,weights)
 head(data)
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 
 ## 4. Load data of gene sets
@@ -216,6 +219,7 @@ head(MSigDB.KEGG.Pathway$annot)
 # the net takes discrete values of 0 or 1
 head(MSigDB.KEGG.Pathway$net[,1:30])
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 
 ### 4.2 Continuous-valued gene sets:
@@ -242,6 +246,7 @@ head(TargetScan.miRNA$annot)
 # the net takes continuous values
 head(TargetScan.miRNA$net[,1:20])
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 ### 4.3 User self-defined gene set
 In adition to the above predefined gene sets, users can also specify their own 
@@ -298,6 +303,7 @@ tail(net2[,1:30])
 format( object.size(net1), units = "auto")
 format( object.size(net2), units = "auto")
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 
 ## 5. Gene set enrichment analysis
@@ -333,6 +339,7 @@ system.time( SGSEA.res2 <- permutationSimpleLmMatrix( fc=data2$fc ,
                               net=net2 , weights=data2$weights , num=100 ) )
 head(SGSEA.res2)
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 ### 5.2 GSEA using weighted multiple linear regression model
 A gene may function in multiple ways and thus appear multiple times in 
@@ -355,6 +362,7 @@ system.time( MGSEA.res2 <- permutationMultipleLmMatrix( fc=data2$fc ,
                               net=net2 , weights=data2$weights , num=1000 ) )
 head(MGSEA.res2)
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
 
 ### 5.3 One-step weightedGSEA
 In user's convenience, we combine the above procedures together into one 
@@ -388,3 +396,6 @@ weightedGSEA(data, geneCol='gene', fcCol='fc', weightCol= 'weights',
 
 dir("./GIGSEA")
 ```
+> [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
+
+
