@@ -25,8 +25,8 @@ signal.
 * * [4.2 Continuous-valued gene sets:](https://github.com/zhushijia/GIGSEA/wiki#42-continuous-valued-gene-sets)
 * * [4.3 User self-defined gene set](https://github.com/zhushijia/GIGSEA/wiki#43-user-self-defined-gene-set)
 * [5. Gene set enrichment analysis](https://github.com/zhushijia/GIGSEA/wiki#5-gene-set-enrichment-analysis)
-* * [5.1 GSEA using weighted simple linear regression](https://github.com/zhushijia/GIGSEA/wiki#51-gene-set-enrichment-analysis-using-weighted-simple-linear-regression)
-* * [5.2 GSEA using weighted multiple regression model](https://github.com/zhushijia/GIGSEA/wiki#52-gene-set-enrichment-analysis-using-weighted-multiple-regression-model)
+* * [5.1 GSEA using weighted simple linear regression model](https://github.com/zhushijia/GIGSEA/wiki#51-gene-set-enrichment-analysis-using-weighted-simple-linear-regression)
+* * [5.2 GSEA using weighted multiple linear regression model](https://github.com/zhushijia/GIGSEA/wiki#52-gene-set-enrichment-analysis-using-weighted-multiple-regression-model)
 * * [5.3 One-step weighted GSEA](https://github.com/zhushijia/GIGSEA/wiki#53-one-step-weightedgsea)
 
 
