@@ -379,6 +379,8 @@ SGSEA. Users can specify `MGSEAthres` to perform MGMEA for those with less than
 ```{r}
 # import packages and prepare data as above
 library(GIGSEA)
+
+# load database of Fantom5.TF, TargetScan.miRNA and org.Hs.eg.GO
 library(GIGSEAdata)
 
 # prepare the dataset
