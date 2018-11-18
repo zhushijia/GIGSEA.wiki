@@ -229,6 +229,9 @@ the row represents the gene, and the column represents the miRNA. Each entry
 takes continuous values of pct, representing the binding affinity of miRNA on 
 the gene 3' UTR.   
 ```{r}
+# TargetScan.miRNA requires the "GIGSEAdata" package
+library(GIGSEAdata)
+
 # load data
 data(TargetScan.miRNA)
 
