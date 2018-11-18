@@ -169,12 +169,12 @@ function as potential transcription factor binding sites. It comprises 615 TFs
 (seed matches) of human mature miRNA in their 3'-UTRs. It comprises 221 miRNAs 
 (column) and 7444 genes (row). See c3.mir.v6.0.symbols.gmt.txt at
 <http://software.broadinstitute.org/gsea/msigdb/collections.jsp#C3>
-- `GO`: Gene sets that contain genes annotated by the same Gene Ontology (GO) 
+- `org.Hs.eg.GO`: Gene sets that contain genes annotated by the same Gene Ontology (GO) 
 term. For each GO term, we not only incorporate its own gene sets, but also 
 incorporate the gene sets belonging to its offsprings. See the "database GO.db" 
 in R. 
 
-2) **continuous-valued gene sets**:
+2) **continuous-valued gene sets (require R package "GIGSEAdata")**:
 - `Fantom5.TF`: The human transcript promoter locations were obtained from 
 Fantom5. Based on the promoter locations, the tool MotEvo was used to predict 
 the human transcriptional factor (TF) target sites. The dataset contains 500 
@@ -182,7 +182,7 @@ Positional Weight Matrices (PWM) and 21964 genes. For each PWM, there is a list
 of associated human TFs, ordered by percent identity of TFs known to bind sites 
 of the PWM. The list of associations was checked manually. The entire set of 
 PWMs and mapping to associated TFs is available from the SwissRegulon website
-<http://www.swissregulon.unibas.ch>.
+<http://www.swissregulon.unibas.ch>. 
 - `TargetScan.miRNA`: Gene sets of predicted human miRNA target sites were 
 downloaded from TargetScan. TargetScan groups miRNAs that have identical 
 subsequences at positions 2 through 8 of the miRNA, i.e. the 2-7 seed region 
@@ -379,6 +379,7 @@ SGSEA. Users can specify `MGSEAthres` to perform MGMEA for those with less than
 ```{r}
 # import packages and prepare data as above
 library(GIGSEA)
+library(GIGSEAdata)
 
 # prepare the dataset
 data(heart.metaXcan)
@@ -391,11 +392,10 @@ data <- data.frame(gene,fc,weights)
 
 # run one-step GIGSEA 
 weightedGSEA(data, geneCol='gene', fcCol='fc', weightCol= 'weights',
-    geneSet=c("MSigDB.KEGG.Pathway","Fantom5.TF","TargetScan.miRNA","GO"), 
+    geneSet=c("MSigDB.KEGG.Pathway","Fantom5.TF","TargetScan.miRNA","org.Hs.eg.GO"), 
     permutationNum=10000, outputDir="./GIGSEA" )
 
 dir("./GIGSEA")
 ```
 > [Back to home](https://github.com/zhushijia/GIGSEA/wiki#contents)
-
 
