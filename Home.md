@@ -169,7 +169,7 @@ function as potential transcription factor binding sites. It comprises 615 TFs
 (seed matches) of human mature miRNA in their 3'-UTRs. It comprises 221 miRNAs 
 (column) and 7444 genes (row). See c3.mir.v6.0.symbols.gmt.txt at
 <http://software.broadinstitute.org/gsea/msigdb/collections.jsp#C3>
-- `org.Hs.eg.GO`(require R package [GIGSEAdata](https://github.com/zhushijia/GIGSEAdata)): 
+- `org.Hs.eg.GO`(require [GIGSEAdata](https://github.com/zhushijia/GIGSEAdata)): 
 Gene sets that contain genes annotated by the same Gene Ontology (GO) 
 term. For each GO term, we not only incorporate its own gene sets, but also 
 incorporate the gene sets belonging to its offsprings. See the "database GO.db" 
