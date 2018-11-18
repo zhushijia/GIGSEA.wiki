@@ -174,7 +174,7 @@ term. For each GO term, we not only incorporate its own gene sets, but also
 incorporate the gene sets belonging to its offsprings. See the "database GO.db" 
 in R. 
 
-2) **continuous-valued gene sets (require R package ["GIGSEAdata"](https://github.com/zhushijia/GIGSEAdata))**:
+2) **continuous-valued gene sets (require R package [GIGSEAdata](https://github.com/zhushijia/GIGSEAdata))**:
 - `Fantom5.TF`: The human transcript promoter locations were obtained from 
 Fantom5. Based on the promoter locations, the tool MotEvo was used to predict 
 the human transcriptional factor (TF) target sites. The dataset contains 500 
